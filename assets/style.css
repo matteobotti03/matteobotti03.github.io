@@ -17,3 +17,6 @@
 .project .card-actions .card-site{grid-column:2;grid-row:1}
 .project .card-actions .card-site:hover{filter:brightness(.95)}
 @media(max-width:370px){.project .card-actions{grid-template-columns:1fr}.project .card-actions .github-btn,.project .card-actions .card-site{grid-column:auto;grid-row:auto}}
+
+/* Consistent social links */
+.social-link{display:inline-flex;align-items:center;gap:7px}.social-link .btn-icon{width:16px;height:16px;flex:0 0 16px}.nav nav .social-link .btn-icon{width:15px;height:15px;flex-basis:15px}footer .social-link .btn-icon{width:13px;height:13px;flex-basis:13px}
